@@ -6,8 +6,8 @@
 <div align="center">
 
 <p float="left">
-<img src="images/Shoe.jpeg" alt="Competition Stack" width="40%" />
-  <img src="images/ShoeFP.jpeg" alt="Robot Setup" width="40%" />
+<img src="Images/Shoe.jpeg" alt="Competition Stack" width="40%" />
+  <img src="Images/ShoeFP.jpeg" alt="Robot Setup" width="40%" />
 </p>
 
 </div>
